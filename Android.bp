@@ -13729,6 +13729,7 @@ cc_prebuilt_library_shared {
     strip: {
         none: true,
     },
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -25899,6 +25900,7 @@ cc_prebuilt_library_shared {
     strip: {
         none: true,
     },
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -28952,6 +28954,7 @@ cc_prebuilt_library_shared {
     strip: {
         none: true,
     },
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -31097,6 +31100,7 @@ cc_prebuilt_binary {
                 "proprietary/vendor/bin/hw/android.hardware.media.c2@1.2-mediatek-64b",
             ],
             shared_libs: [
+                "libstagefright_foundation-v33",
                 "libbase",
                 "liblog",
                 "libcodec2",
